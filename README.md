@@ -89,7 +89,7 @@ Provides an overall view of customer retention versus churn.
 
 **Priyanka Chaurasiya**
 
-🔗 LinkedIn: [www.linkedin.com/in/priyankachaurasiya04](http://www.linkedin.com/in/priyankachaurasiya04)
+🔗 LinkedIn: https://www.linkedin.com/in/priyanka-chaurasiya04/
 
 ---
 
